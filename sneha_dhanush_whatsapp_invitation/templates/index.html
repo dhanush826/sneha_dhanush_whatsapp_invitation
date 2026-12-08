@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7f8">
+  <meta name="description" content="You are invited to celebrate the engagement of Sneha and Dhanush on 11 March 2027.">
+  <title>Sneha & Dhanush | Engagement Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <main>
+    <section class="opening-screen" id="openingScreen" aria-label="Touch to open invitation">
+      <div class="opening-heading">
+        <span class="tiny-flower">✿</span>
+        <p class="eyebrow">A special invitation for you</p>
+        <h1>Sneha <i>&</i> Dhanush</h1>
+        <p class="opening-date">11 MARCH 2027</p>
+      </div>
+
+      <button class="envelope-button" id="envelopeButton" type="button" aria-label="Touch to open the engagement invitation">
+        <span class="envelope-shadow"></span>
+        <span class="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter">
+            <span class="letter-border">
+              <span class="letter-small">YOU ARE INVITED</span>
+              <span class="letter-script">Sneha <i>&</i> Dhanush</span>
+              <span class="letter-date">11 · 03 · 2027</span>
+              <span class="letter-flower">❀</span>
+            </span>
+          </span>
+          <span class="flap"></span>
+          <span class="front-left"></span>
+          <span class="front-right"></span>
+          <span class="front-bottom"></span>
+          <span class="wax-seal">S<span>&</span>D</span>
+        </span>
+      </button>
+
+      <button class="touch-prompt" id="touchPrompt" type="button">
+        <span class="pulse-dot"></span>
+        TOUCH TO OPEN
+      </button>
+      <p class="opening-footer">WITH LOVE AND BLESSINGS</p>
+    </section>
+
+    <section class="invitation-content" id="invitationContent" aria-hidden="true">
+      <div class="content-inner">
+        <div class="top-decoration">❀</div>
+        <p class="eyebrow">Together with our families</p>
+        <p class="intro-copy">We joyfully invite you to celebrate the engagement of</p>
+        <h2 class="couple-names">Sneha <i>&</i> Dhanush</h2>
+        <div class="ornament">— ❀ —</div>
+        <p class="heart-line">Two hearts, one promise, a beautiful beginning.</p>
+
+        <div class="date-panel">
+          <span class="date-weekday">THURSDAY</span>
+          <div class="date-numbers"><strong>11</strong><span></span><strong>03</strong><span></span><strong>2027</strong></div>
+          <span class="date-month">MARCH</span>
+        </div>
+
+        <div class="details-panel">
+          <div class="detail-row">
+            <span class="detail-icon">♡</span>
+            <div>
+              <span class="detail-label">TIME</span>
+              <strong>10:00 AM – 2:00 PM</strong>
+            </div>
+          </div>
+          <div class="detail-separator"></div>
+          <div class="detail-row">
+            <span class="detail-icon">⌖</span>
+            <div>
+              <span class="detail-label">VENUE</span>
+              <strong>SLM Party Hall</strong>
+              <a href="https://share.google/CiOdKZYDrEs6BOU2J" target="_blank" rel="noopener noreferrer">View location ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="closing-copy">Your presence and blessings will make our day even more special.</p>
+        <div class="bottom-decoration">✿</div>
+        <p class="signature">With love,<br><span>Sneha & Dhanush</span></p>
+        <p class="last-line">WE LOOK FORWARD TO CELEBRATING WITH YOU</p>
+      </div>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
